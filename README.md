@@ -1,2 +1,2 @@
 # lightdm-agro
-my farm production 
+my farm product
